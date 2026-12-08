@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Log In" id="K9ZzVFUOa83TibhcTFWW">
+    <mxGraphModel dx="1886" dy="1034" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="LPBEupmojbxajTadoiFP-1" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=18;fontColor=#1F3A5F;" value="&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; Login Sequence Diagram" vertex="1">
+          <mxGeometry height="30" width="600" x="535" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="LPBEupmojbxajTadoiFP-2" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=10;" value="User" vertex="1">
+          <mxGeometry height="50" width="30" x="306" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="LPBEupmojbxajTadoiFP-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=12;fillColor=#ffffff;strokeColor=#000000;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Login UI&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="100" x="551" y="225" as="geometry" />
+        </mxCell>
+        <mxCell id="LPBEupmojbxajTadoiFP-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=12;fillColor=#ffffff;strokeColor=#000000;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Supabase&lt;br&gt;Auth&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="100" x="831" y="225" as="geometry" />
+        </mxCell>
+        <mxCell id="LPBEupmojbxajTadoiFP-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=12;fillColor=#ffffff;strokeColor=#000000;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Profiles&lt;br&gt;Database&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="100" x="1111" y="225" as="geometry" />
+        </mxCell>
+        <mxCell id="LPBEupmojbxajTadoiFP-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=12;fillColor=#ffffff;strokeColor=#000000;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Role&lt;br&gt;Dashboard&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="100" x="1391" y="225" as="geometry" />
+        </mxCell>
+        <mxCell id="LPBEupmojbxajTadoiFP-7" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeWidth=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="321" y="253" as="sourcePoint" />
+            <mxPoint x="321" y="1115" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LPBEupmojbxajTadoiFP-8" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeWidth=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="601" y="265" as="sourcePoint" />
+            <mxPoint x="601" y="1115" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LPBEupmojbxajTadoiFP-9" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeWidth=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="881" y="265" as="sourcePoint" />
+            <mxPoint x="881" y="1115" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LPBEupmojbxajTadoiFP-10" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeWidth=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1161" y="265" as="sourcePoint" />
+            <mxPoint x="1161" y="1115" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LPBEupmojbxajTadoiFP-11" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeWidth=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1441" y="265" as="sourcePoint" />
+            <mxPoint x="1441" y="1115" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LPBEupmojbxajTadoiFP-12" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;fillColor=none;fontStyle=0;fontSize=11;width=60;height=25;" value="alt" vertex="1">
+          <mxGeometry height="515" width="1328" x="200" y="515" as="geometry" />
+        </mxCell>
+        <mxCell id="LPBEupmojbxajTadoiFP-13" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;fillColor=none;fontStyle=0;fontSize=11;width=60;height=25;" value="alt" vertex="1">
+          <mxGeometry height="260" width="1280" x="218" y="645" as="geometry" />
+        </mxCell>
+        <mxCell id="LPBEupmojbxajTadoiFP-14" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeWidth=1.5;strokeColor=#E67E22;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="200" y="935" as="sourcePoint" />
+            <mxPoint x="1528" y="935" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LPBEupmojbxajTadoiFP-16" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeWidth=1.5;strokeColor=#E67E22;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="218" y="790" as="sourcePoint" />
+            <mxPoint x="1498" y="790" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LPBEupmojbxajTadoiFP-17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=9;fontStyle=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;[Credentials match]&lt;/font&gt;" vertex="1">
+          <mxGeometry height="28" width="130" x="206" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="LPBEupmojbxajTadoiFP-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=9;fontStyle=1;fillColor=#f8cecc;strokeColor=#b85450;" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;[Credentials do not match]&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="130" x="206" y="941" as="geometry" />
+        </mxCell>
+        <mxCell id="LPBEupmojbxajTadoiFP-19" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=9;fontStyle=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;font style=&quot;font-size: 12px;&quot;&gt;[Profile exists + role ]&lt;/font&gt;" vertex="1">
+          <mxGeometry height="26" width="210" x="224" y="685" as="geometry" />
+        </mxCell>
+        <mxCell id="LPBEupmojbxajTadoiFP-21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=9;fontStyle=1;fillColor=#f8cecc;strokeColor=#b85450;" value="&lt;font style=&quot;font-size: 12px;&quot;&gt;[Profile missing OR role mismatch]&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="210" x="224" y="831" as="geometry" />
+        </mxCell>
+        <mxCell id="LPBEupmojbxajTadoiFP-22" parent="1" style="html=1;fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="45" width="10" x="596" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="LPBEupmojbxajTadoiFP-23" parent="1" style="html=1;fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="710" width="10" x="596" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="LPBEupmojbxajTadoiFP-24" parent="1" style="html=1;fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="60" width="10" x="876" y="435" as="geometry" />
+        </mxCell>
+        <mxCell id="LPBEupmojbxajTadoiFP-25" parent="1" style="html=1;fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="50" width="10" x="1156" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="LPBEupmojbxajTadoiFP-26" parent="1" style="html=1;fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="30" width="10" x="1436" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="LPBEupmojbxajTadoiFP-28" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;endSize=8;curved=0;rounded=0;fontSize=12;" value="&lt;font style=&quot;font-size: 17px;&quot;&gt;openLoginPage()&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="321" y="311" as="sourcePoint" />
+            <mxPoint x="596" y="311" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LPBEupmojbxajTadoiFP-29" connectable="0" parent="LPBEupmojbxajTadoiFP-28" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;" value="Text" vertex="1">
+          <mxGeometry relative="1" x="0.0119" y="-15" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LPBEupmojbxajTadoiFP-30" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;endFill=0;endSize=8;dashed=1;curved=0;rounded=0;fontSize=12;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;return&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="596" y="335" as="sourcePoint" />
+            <mxPoint x="321" y="335" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LPBEupmojbxajTadoiFP-31" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;endSize=8;curved=0;rounded=0;fontSize=12;" value="&lt;font style=&quot;font-size: 17px;&quot;&gt;enterCredentials(email, password)&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="321" y="375" as="sourcePoint" />
+            <mxPoint x="596" y="375" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LPBEupmojbxajTadoiFP-32" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;endSize=8;curved=0;rounded=0;fontSize=12;" value="&lt;font style=&quot;font-size: 17px;&quot;&gt;signInWithPassword(credentials)&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="606" y="445" as="sourcePoint" />
+            <mxPoint x="876" y="445" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LPBEupmojbxajTadoiFP-33" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;endFill=0;endSize=8;dashed=1;curved=0;rounded=0;fontSize=12;" value="&lt;font style=&quot;font-size: 17px;&quot;&gt;return authResult&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="876" y="485" as="sourcePoint" />
+            <mxPoint x="606" y="485" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LPBEupmojbxajTadoiFP-34" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;endSize=8;curved=0;rounded=0;fontSize=12;" value="&lt;font style=&quot;font-size: 17px;&quot;&gt;getUserProfile(userId)&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="606" y="590" as="sourcePoint" />
+            <mxPoint x="1156" y="590" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LPBEupmojbxajTadoiFP-35" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;endFill=0;endSize=8;dashed=1;curved=0;rounded=0;fontSize=12;" value="&lt;font style=&quot;font-size: 17px;&quot;&gt;profileData (userId, role)&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1156" y="620" as="sourcePoint" />
+            <mxPoint x="606" y="620" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LPBEupmojbxajTadoiFP-36" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;endFill=0;endSize=8;curved=0;rounded=0;fontSize=12;" value="&lt;font style=&quot;font-size: 17px;&quot;&gt;openUserDashboard()&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="606" y="715" as="sourcePoint" />
+            <mxPoint x="1436" y="715" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LPBEupmojbxajTadoiFP-38" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;endFill=0;endSize=8;curved=0;rounded=0;fontSize=12;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;Show access error()&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="596" y="880" as="sourcePoint" />
+            <mxPoint x="321" y="880" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LPBEupmojbxajTadoiFP-39" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;endFill=0;endSize=8;curved=0;rounded=0;fontSize=12;" value="&lt;font style=&quot;font-size: 17px;&quot;&gt;Display login error&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="596" y="990" as="sourcePoint" />
+            <mxPoint x="321" y="990" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LPBEupmojbxajTadoiFP-40" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;endFill=0;endSize=8;dashed=1;curved=0;rounded=0;fontSize=12;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;return&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="596" y="1070" as="sourcePoint" />
+            <mxPoint x="321" y="1070" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LPBEupmojbxajTadoiFP-41" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=130;height=25;fillColor=none;fontStyle=1;fontSize=12;" value="&lt;span style=&quot;font-size: 14px; background-color: rgb(255, 255, 255);&quot;&gt;sd Log In&lt;/span&gt;" vertex="1">
+          <mxGeometry height="990" width="1410" x="153" y="120" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
